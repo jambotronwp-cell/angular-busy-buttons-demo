@@ -2,7 +2,7 @@
 
 You press a button and nothing happens. Did it work? This demo shows the same four actions on the same slow server twice: as most pages do it, and with one rule applied.
 
-[**Run it in the browser on StackBlitz**](https://stackblitz.com/github/jambotronwp-cell/angular-busy-buttons-demo), or on your machine:
+[**Open the live page**](https://busy-buttons-demo.jambocheck.com), [run and edit it on StackBlitz](https://stackblitz.com/github/jambotronwp-cell/angular-busy-buttons-demo) (the first start takes about two minutes), or start it on your machine:
 
 ```
 npm install
