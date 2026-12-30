@@ -2,6 +2,8 @@
 
 You press a button and nothing happens. Did it work? This demo shows the same four actions on the same slow server twice: as most pages do it, and with one rule applied.
 
+[**Run it in the browser on StackBlitz**](https://stackblitz.com/github/jambotronwp-cell/angular-busy-buttons-demo), or on your machine:
+
 ```
 npm install
 npm start
@@ -31,5 +33,7 @@ A second press never sends a second request.
 - `src/app/lib/jt-do.ts`: the button directive, about 110 lines, no dependencies besides Angular and RxJS
 - `src/app/operations.ts`: turns a `202 Accepted` answer into a card
 - `scripts/check-buttons.mjs`: `npm run check` fails if a button that sends a request does not show it
+
+`lru-cache` is pinned in `package.json` only for StackBlitz: Angular CLI does not start there with 11.6.8.
 
 `jt-do.ts` is a shortened version of the directive we use in [Jambotron](https://jambotron.com). MIT license.
