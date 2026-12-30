@@ -16,7 +16,7 @@ import { OperationCards } from './operation-cards';
 
       @if (page() === 'project') {
         <h1>Did the button work?</h1>
-        <p class="lead">Same four actions, same slow server. Press each button on the left, then on the right. Press twice if you feel like it.</p>
+        <p class="lead">Same four actions, same slow server. Press each button under Before, then under After. Press twice if you feel like it.</p>
         <div class="sides">
           <app-before />
           <app-after />
